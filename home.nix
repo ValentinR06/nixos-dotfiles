@@ -27,6 +27,7 @@
     kitty
     discord
     aseprite
+    lazygit
   ];
   
   programs.fish = {
