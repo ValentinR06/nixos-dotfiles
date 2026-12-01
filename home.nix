@@ -1,4 +1,4 @@
-{ config, pkgs, ... }:
+{ config, pkgs, lib, ... }:
 
 {
   home.username = "valentin";
@@ -28,7 +28,16 @@
     discord
     aseprite
     lazygit
+    qt6.qtdeclarative
+    (pkgs.writeShellScriptBin "qmlls-wrapped" ''
+      exec ${lib.getExe' pkgs.qt6.qtdeclarative "qmlls"} \
+        -I ${pkgs.qt6.qtdeclarative}/lib/qt-6/qml \
+        -I ${pkgs.quickshell}/lib/qt-6/qml \
+        "$@"
+    '')
   ];
+
+
   
   programs.fish = {
     enable = true;

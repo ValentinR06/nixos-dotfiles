@@ -19,3 +19,6 @@ Thumbs.db
 # Secrets / Private keys (if not using sops-nix/agenix)
 *.key
 *.pem
+
+.qmlls.ini
+config/quickshell/Colors.qml
