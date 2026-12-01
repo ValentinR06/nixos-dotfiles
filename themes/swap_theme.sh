@@ -101,7 +101,7 @@ reload_environment() {
 
   # --- Kitty Terminal ---
   if pgrep kitty >/dev/null; then
-    killall -SIGUSR1 kitty
+    pkill -USR1 kitty
   fi
 
   # --- Quickshell Refresh ---
