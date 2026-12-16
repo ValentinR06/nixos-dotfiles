@@ -27,3 +27,9 @@ hl.gesture({
 	direction = "horizontal",
 	action = "workspace",
 })
+
+hl.config({
+	gestures = {
+		workspace_swipe_use_r = true,
+	},
+})

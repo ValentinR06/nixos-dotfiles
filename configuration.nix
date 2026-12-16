@@ -20,12 +20,16 @@
     enable32Bit = true;
   };
 
-  services.upower.enable = true;
-
   time.timeZone = "Europe/Vienna";
 
+  services.upower.enable = true;
   services.getty.autologinUser = "valentin";
 
+  services.tailscale = {
+    enable = true;
+    openFirewall = true; # opens Tailscale's UDP port for direct connections
+  };
+  
   programs.hyprland = {
     enable = true;
     xwayland.enable = true;
