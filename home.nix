@@ -8,8 +8,8 @@
   home.packages = with pkgs; [
     grc
     fzf
-    tree
     fastfetch
+    fetch
     noriskclient-launcher
     modrinth-app
     discord
@@ -19,7 +19,6 @@
     hyprpaper
     vscode-fhs
     neovim
-    fastfetch
     superfile
     nautilus
     bluetui
@@ -42,10 +41,13 @@
   programs.fish = {
     enable = true;
     shellAliases = {
-      btw = "echo i use hyprland btw";
+      btw = "echo i use nixos btw";
       rebuild = "sudo nixos-rebuild switch --flake ~/nixos-dotfiles#hyprland-btw";
       update = "nix flake update --flake ~/nixos-dotfiles && sudo nixos-rebuild switch --flake ~/nixos-dotfiles#hyprland-btw";
       
+      c = "clear";
+      ssh = "kitten ssh";
+
       ls = "eza --icons=always --color=always";
       ll = "eza -lh --icons=always --color=always";
       la = "eza -lah --icons=always --color=always";
