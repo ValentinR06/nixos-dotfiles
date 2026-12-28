@@ -26,6 +26,7 @@
     kitty
     discord
     aseprite
+    godot
     lazygit
     qt6.qtdeclarative
     (pkgs.writeShellScriptBin "qmlls-wrapped" ''
@@ -110,7 +111,7 @@
     enable = true;
     settings = {
       user = {
-        name  = "ValentinRoegl";
+        name  = "Valentin Roegl";
         email = "valentin091106@gmail.com";
       };
 

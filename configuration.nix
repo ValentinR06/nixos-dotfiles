@@ -50,7 +50,6 @@
   nixpkgs.config.allowUnfree = true;
 
   programs.fish.enable = true;
-  programs.firefox.enable = true;
   programs.helium.enable = true;
 
   programs.steam = {
