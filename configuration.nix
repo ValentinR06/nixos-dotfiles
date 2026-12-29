@@ -27,7 +27,7 @@
 
   services.tailscale = {
     enable = true;
-    openFirewall = true; # opens Tailscale's UDP port for direct connections
+    openFirewall = true;
   };
   
   programs.hyprland = {
