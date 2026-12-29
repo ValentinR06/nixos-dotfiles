@@ -11,7 +11,6 @@
     fastfetch
     fetch
     noriskclient-launcher
-    modrinth-app
     discord
     spotify
     prismlauncher
@@ -25,8 +24,10 @@
     quickshell
     kitty
     discord
-    aseprite
+    godot
     lazygit
+    # aseprite
+    
     qt6.qtdeclarative
     (pkgs.writeShellScriptBin "qmlls-wrapped" ''
       exec ${lib.getExe' pkgs.qt6.qtdeclarative "qmlls"} \
@@ -110,7 +111,7 @@
     enable = true;
     settings = {
       user = {
-        name  = "ValentinRoegl";
+        name  = "Valentin Roegl";
         email = "valentin091106@gmail.com";
       };
 

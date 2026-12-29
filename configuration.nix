@@ -27,7 +27,7 @@
 
   services.tailscale = {
     enable = true;
-    openFirewall = true; # opens Tailscale's UDP port for direct connections
+    openFirewall = true;
   };
   
   programs.hyprland = {
@@ -50,7 +50,6 @@
   nixpkgs.config.allowUnfree = true;
 
   programs.fish.enable = true;
-  programs.firefox.enable = true;
   programs.helium.enable = true;
 
   programs.steam = {
